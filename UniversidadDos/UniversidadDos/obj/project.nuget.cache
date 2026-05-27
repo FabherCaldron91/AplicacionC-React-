@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "VX9xEfkbLYY=",
+  "dgSpecHash": "D7PD8sk/Kyo=",
   "success": true,
-  "projectFilePath": "C:\\Politecnico\\SemestreTres\\Aplicaciones_uno\\FormularioNet\\UniversidadDos\\UniversidadDos\\UniversidadDos.csproj",
+  "projectFilePath": "C:\\Politecnico\\SemestreTres\\CicloCinco\\Aplicaciones_uno\\AplicacionConBaseEnC#\\UniversidadDos\\UniversidadDos\\UniversidadDos.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Usuario\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\Usuario\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

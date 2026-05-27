@@ -5076,11 +5076,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Politecnico\\SemestreTres\\Aplicaciones_uno\\FormularioNet\\UniversidadDos\\UniversidadDos\\UniversidadDos.csproj",
+      "projectUniqueName": "C:\\Politecnico\\SemestreTres\\CicloCinco\\Aplicaciones_uno\\AplicacionConBaseEnC#\\UniversidadDos\\UniversidadDos\\UniversidadDos.csproj",
       "projectName": "UniversidadDos",
-      "projectPath": "C:\\Politecnico\\SemestreTres\\Aplicaciones_uno\\FormularioNet\\UniversidadDos\\UniversidadDos\\UniversidadDos.csproj",
+      "projectPath": "C:\\Politecnico\\SemestreTres\\CicloCinco\\Aplicaciones_uno\\AplicacionConBaseEnC#\\UniversidadDos\\UniversidadDos\\UniversidadDos.csproj",
       "packagesPath": "C:\\Users\\Usuario\\.nuget\\packages\\",
-      "outputPath": "C:\\Politecnico\\SemestreTres\\Aplicaciones_uno\\FormularioNet\\UniversidadDos\\UniversidadDos\\obj\\",
+      "outputPath": "C:\\Politecnico\\SemestreTres\\CicloCinco\\Aplicaciones_uno\\AplicacionConBaseEnC#\\UniversidadDos\\UniversidadDos\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -5095,6 +5095,7 @@
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -5173,7 +5174,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.313/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

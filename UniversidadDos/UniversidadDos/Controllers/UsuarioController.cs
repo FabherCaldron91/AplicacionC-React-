@@ -25,7 +25,7 @@ namespace UniversidadDos.Controllers
             var estudiante = await _context.Estudiantes
                .Select(e => new EstudiantesDto
                {
-                   Id = e.Id,
+                   
                    Nombre = e.Nombre,
                    Apellido = e.Apellido,
                    Correo = e.Correo,
